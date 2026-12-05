@@ -1,0 +1,34 @@
+{
+  "id": "akirapvp",
+  "name": "AkiraPvP Network",
+  "description": "Competitive HCF, KitMap and PvP network.",
+  "primaryAddress": "akirapvp.lat",
+  "addresses": [
+    "akirapvp.lat"
+  ],
+  "primaryMinecraftVersion": "1.8.9",
+  "minecraftVersions": [
+    "1.8.9"
+  ],
+  "gameTypes": [
+    "HCF",
+    "PvP"
+  ],
+  "primaryColor": "#000000",
+  "secondaryColor": "#ffffff",
+  "primaryRegion": "NA",
+  "regions": [
+    "NA"
+  ],
+  "primaryLanguage": "es-EN",
+  "languages": [
+    "es-EN",
+    "en"
+  ],
+  "store": "https://store.akirapvp.lat",
+  "socials": {
+    "discord": "https://discord.gg/qs4msyqJZw",
+    "twitter": "https://twitter.com/akirapvpne",
+    "tiktok": "https://www.tiktok.com/@akirapvpnet"
+  }
+}
