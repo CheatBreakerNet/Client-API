@@ -1,6 +1,7 @@
 {
   "id": "flummy",
   "name": "Flummy",
+  "description": "Network made for the players, by the players",
   "addresses": [
     "flummy.club"
   ],
