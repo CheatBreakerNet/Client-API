@@ -1,0 +1,32 @@
+{
+    "id": "mchg",
+    "name": "MCHG Hardcore Games",
+    "description": "Fan remake of 2013 Hardcore Games, kits and soup",
+    "addresses": [
+        "playmchg.com"
+    ],
+    "primaryAddress": "playmchg.com",
+    "minecraftVersions": [
+        "1.8.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "primaryColor": "#b02c22",
+    "secondaryColor": "#86613f",
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "gameTypes": [
+        "PvP",
+        "Hardcore",
+        "Minigames"
+    ],
+    "website": "https://playmchg.com",
+    "socials": {
+        "discord": "https://discord.gg/BZutvuEgWj"
+    }
+}
